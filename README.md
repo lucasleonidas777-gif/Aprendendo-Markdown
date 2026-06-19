@@ -53,7 +53,34 @@ Para Marcar Dentro Das Opcões Apenas Adicione Um: **X**
 
 <img width="1044" height="688" alt="Captura de tela 2026-06-17 144455" src="https://github.com/user-attachments/assets/6d914bde-8c41-4cbd-b6cb-65f3413d946d" />
 
+
 # Adicionando Links Dentro Do GitHub
 
 [Acesse Meu GitHub](https://github.com/lucasleonidas777-gif)
 
+
+# Adicionando Tabelas Funcionais 
+
+Utilizando: | Ou ---
+
+| Idade | Nome | Nota | Numero
+---|---|---|---
+17 | João | 7,5 | 1
+16 | Lucas | 9,0 | 2 
+17 | Matheus | 3,5 | 3
+15 | Juca | 0,0 | 4
+
+# Lista De Comandos
+
+Para Que Serve o Comando `document.getElementByld()` Da Linguagem JavaScript.
+
+Foi Utilizado: ```
+
+Testando.. Olha Meu Programa em Python
+```
+num = int(input('Digite um valor:')
+if num %2 ==0:
+    Print(f'O Valor {num} é PAR')
+else:
+    print(f'0 valor {num} é ÍMPAR' )
+```
