@@ -53,3 +53,7 @@ Para Marcar Dentro Das Opcões Apenas Adicione Um: **X**
 
 <img width="1044" height="688" alt="Captura de tela 2026-06-17 144455" src="https://github.com/user-attachments/assets/6d914bde-8c41-4cbd-b6cb-65f3413d946d" />
 
+# Adicionando Links Dentro Do GitHub
+
+[Acesse Meu GitHub](https://github.com/lucasleonidas777-gif)
+
